@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="sans-serif" font-size="14">
+<title>The six kinds of 3-D chart (--kind)</title>
+<rect width="760" height="330" fill="#fafafa"/>
+<g stroke="#445" stroke-width="1.2" fill="none">
+<rect x="15" y="15" width="230" height="140" rx="8" fill="#fff"/><rect x="265" y="15" width="230" height="140" rx="8" fill="#fff"/><rect x="515" y="15" width="230" height="140" rx="8" fill="#fff"/>
+<rect x="15" y="175" width="230" height="140" rx="8" fill="#fff"/><rect x="265" y="175" width="230" height="140" rx="8" fill="#fff"/><rect x="515" y="175" width="230" height="140" rx="8" fill="#fff"/>
+<!-- surface --><g transform="translate(0,-10)">
+<path d="M40 105L110 70L200 85L225 120L150 140L60 125Z" fill="#9ad0c2" fill-opacity=".7"/><path d="M110 70L150 140M60 125L200 85" stroke="#2b7a6b"/>
+</g>
+<!-- wireframe -->
+<path d="M290 105L360 70L450 85L475 120L400 140L310 125Z"/><path d="M300 115L370 78M310 125L385 85M325 133L415 92M345 137L440 100M330 110L420 128M345 98L430 112M360 85L440 100" stroke="#667"/>
+<!-- contour --><g transform="translate(0,-14)">
+<path d="M545 120L615 85L705 100L730 135L655 150L565 135Z" fill="#eef"/><ellipse cx="640" cy="118" rx="55" ry="14"/><ellipse cx="640" cy="114" rx="36" ry="9"/><ellipse cx="640" cy="110" rx="18" ry="5"/>
+</g>
+<!-- isolines --><g transform="translate(0,-14)">
+<path d="M35 250C80 215 130 285 215 235M40 270C85 235 135 305 220 255M45 290C90 255 140 325 225 275" stroke="#2457c5" /><path d="M80 218C95 250 70 275 90 300M130 238C145 262 125 285 140 305M175 258C190 270 170 290 185 306" stroke="#d9822b"/>
+</g>
+<!-- scatter -->
+<g fill="#7b3fa0" stroke="none"><circle cx="300" cy="280" r="3"/><circle cx="320" cy="255" r="3"/><circle cx="345" cy="270" r="3"/><circle cx="370" cy="235" r="3"/><circle cx="395" cy="255" r="3"/><circle cx="415" cy="225" r="3"/><circle cx="440" cy="245" r="3"/><circle cx="460" cy="215" r="3"/><circle cx="335" cy="295" r="3"/><circle cx="385" cy="285" r="3"/><circle cx="435" cy="275" r="3"/><circle cx="480" cy="250" r="3"/></g>
+<!-- dome -->
+<path d="M545 290C560 215 600 205 630 215C660 205 700 215 715 290" fill="#f6c37a" fill-opacity=".7"/><path d="M545 290H715" /><circle cx="630" cy="213" r="4" fill="#222" stroke="none"/>
+</g>
+<g fill="#223" text-anchor="middle">
+<text x="130" y="30" font-weight="bold">surface</text><text x="380" y="30" font-weight="bold">wireframe</text><text x="630" y="30" font-weight="bold">contour</text>
+<text x="130" y="190" font-weight="bold">isolines</text><text x="380" y="190" font-weight="bold">scatter</text><text x="630" y="190" font-weight="bold">dome</text>
+<g font-size="12"><text x="130" y="150">surface + two-phase region</text><text x="380" y="150">grid of lines</text><text x="630" y="150">projected on the floor</text>
+<text x="130" y="310">isotherms and isobars</text><text x="380" y="310">cloud of states</text><text x="630" y="310">liquid to vapour</text></g>
+</g>
+</svg>

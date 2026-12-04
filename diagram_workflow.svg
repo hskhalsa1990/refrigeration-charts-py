@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="sans-serif" font-size="14">
+<title>coolplot command: from input to output</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#445"/></marker></defs>
+<rect width="760" height="420" fill="#fafafa"/>
+<g stroke="#445" stroke-width="1.5" fill="none" marker-end="url(#a)">
+<path d="M170 110H215"/><path d="M170 210H215"/><path d="M340 160V185" /><path d="M450 235H495"/><path d="M450 160L495 120"/><path d="M450 235L495 330" />
+<path d="M340 250V290"/><path d="M630 120H665"/><path d="M630 235H665"/></g>
+<g stroke="#445" stroke-width="1.5">
+<rect x="20" y="85" width="150" height="50" rx="8" fill="#e3f0ff"/><rect x="20" y="185" width="150" height="50" rx="8" fill="#e3f0ff"/>
+<rect x="215" y="60" width="235" height="100" rx="8" fill="#fff4d6"/><rect x="215" y="185" width="235" height="65" rx="8" fill="#e8f5e1"/>
+<rect x="495" y="85" width="135" height="50" rx="8" fill="#f3e5f5"/><rect x="495" y="200" width="135" height="70" rx="8" fill="#f3e5f5"/>
+<rect x="665" y="85" width="80" height="50" rx="8" fill="#fde7e7"/><rect x="665" y="210" width="80" height="50" rx="8" fill="#fde7e7"/>
+<rect x="215" y="290" width="235" height="60" rx="8" fill="#e8f5e1"/><rect x="495" y="300" width="135" height="60" rx="8" fill="#fde7e7"/>
+</g>
+<g fill="#223" text-anchor="middle">
+<text x="95" y="107">states.csv</text><text x="95" y="124" font-size="12">--csv</text>
+<text x="95" y="207">cycle model</text><text x="95" y="224" font-size="12">--model</text>
+<text x="332" y="85" font-weight="bold">coolplot command</text>
+<text x="332" y="107" font-size="12">coolplot R290 ph|3D:pvT</text><text x="332" y="125" font-size="12">-o file  --summary</text><text x="332" y="143" font-size="12">--save-csv</text>
+<text x="332" y="212" font-weight="bold">Cycle</text><text x="332" y="232" font-size="12">states, loops, results (COP)</text>
+<text x="562" y="107">2D chart</text><text x="562" y="124" font-size="12">PropertyDiagram</text>
+<text x="562" y="225">3D surface</text><text x="562" y="243" font-size="12">surface3d</text><text x="562" y="260" font-size="12">dome + cycle</text>
+<text x="705" y="107">png svg</text><text x="705" y="124" font-size="12">pdf</text>
+<text x="705" y="232">png svg</text><text x="705" y="249" font-size="12">pdf html</text>
+<text x="332" y="315" font-weight="bold">CoolProp</text><text x="332" y="335" font-size="12">fluid properties</text>
+<text x="562" y="325">summary</text><text x="562" y="343" font-size="12">tables, states CSV</text>
+</g>
+<text x="380" y="395" text-anchor="middle" fill="#445" font-size="12">simple_compression, two_stage, rankine</text>
+</svg>

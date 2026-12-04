@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="sans-serif" font-size="14">
+<title>two_stage with a flash tank: the plant and its states 1 to 8 (schematic)</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#445"/></marker></defs>
+<rect width="760" height="440" fill="#fafafa"/>
+<g stroke="#445" stroke-width="1.8" fill="none" marker-end="url(#a)">
+<path d="M524 70H402"/><path d="M240 70H110V133"/><path d="M110 177V225H298"/>
+<path d="M380 180V135H560V108"/><path d="M340 270V303"/><path d="M340 337V390H478"/>
+<path d="M620 390H700V338"/><path d="M700 262V225H422"/>
+</g>
+<g stroke="#445" stroke-width="1.5">
+<rect x="240" y="50" width="160" height="40" rx="8" fill="#fde7e7"/>
+<rect x="300" y="180" width="120" height="90" rx="8" fill="#e3f0ff"/>
+<rect x="480" y="370" width="140" height="40" rx="8" fill="#e3f0ff"/>
+<circle cx="560" cy="70" r="38" fill="#fff4d6"/><circle cx="700" cy="300" r="38" fill="#fff4d6"/>
+<path d="M90 135L130 135L110 155ZM90 175L130 175L110 155Z" fill="#e8f5e1"/>
+<path d="M320 305L360 305L340 321ZM320 337L360 337L340 321Z" fill="#e8f5e1"/>
+</g>
+<g fill="#223" text-anchor="middle">
+<text x="320" y="75">condenser</text><text x="320" y="40" font-size="12" fill="#b03030">heat out</text>
+<text x="360" y="222">flash tank</text><text x="360" y="240" font-size="11">liquid below,</text><text x="360" y="254" font-size="11">vapour above</text>
+<text x="550" y="395">evaporator</text><text x="550" y="428" font-size="12" fill="#2457c5">heat in</text>
+<text x="560" y="68" font-size="12">HP</text><text x="560" y="84" font-size="12">compressor</text>
+<text x="700" y="298" font-size="12">LP</text><text x="700" y="314" font-size="12">compressor</text>
+</g>
+<g fill="#445" font-size="12">
+<text x="145" y="159">HP valve</text><text x="372" y="325">LP valve</text>
+<text x="20" y="430" fill="#667">schematic, not to scale</text>
+</g>
+<g font-weight="bold" fill="#223" text-anchor="middle">
+<circle cx="660" cy="368" r="12" fill="#fff" stroke="#445"/><text x="660" y="373">1</text>
+<circle cx="732" cy="240" r="12" fill="#fff" stroke="#445"/><text x="732" y="245">2</text>
+<circle cx="404" cy="158" r="12" fill="#fff" stroke="#445"/><text x="404" y="163">3</text>
+<circle cx="462" cy="50" r="12" fill="#fff" stroke="#445"/><text x="462" y="55">4</text>
+<circle cx="172" cy="50" r="12" fill="#fff" stroke="#445"/><text x="172" y="55">5</text>
+<circle cx="140" cy="205" r="12" fill="#fff" stroke="#445"/><text x="140" y="210">6</text>
+<circle cx="366" cy="288" r="12" fill="#fff" stroke="#445"/><text x="366" y="293">7</text>
+<circle cx="410" cy="366" r="12" fill="#fff" stroke="#445"/><text x="410" y="371">8</text>
+</g>
+</svg>
