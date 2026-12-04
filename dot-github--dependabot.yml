@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Keeps the actions in .github/workflows current
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+  # Keeps the documentation requirements current (docs/requirements.txt)
+  - package-ecosystem: "pip"
+    directory: "/docs"
+    schedule:
+      interval: "monthly"
